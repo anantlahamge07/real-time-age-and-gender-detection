@@ -1,29 +1,24 @@
-# Gender & Age Detection using Deep Learning 
+# Real-Time Age and Gender Detection
 
-This project uses **TensorFlow**, **Keras**, and **MobileNetV2** to detect the **gender** and estimate the **age** of individuals from facial images. It demonstrates how pre-trained models can be fine-tuned for classification and regression tasks on facial datasets.
+A computer-vision project exploring age estimation and gender classification from facial images.
 
-##  Features
-- Gender classification (Male/Female)
-- Age estimation (regression)
-- Based on MobileNetV2 (lightweight CNN)
-- Image preprocessing with OpenCV
-- Real-time or static image prediction
-- Visualization with bounding boxes and labels
+## Overview
+The project README and notebook describe a workflow based on TensorFlow/Keras and MobileNetV2, with OpenCV for image processing. The two prediction tasks are:
+- **Gender classification** from a face image.
+- **Age estimation** as a regression task.
 
-##  Dataset
-Uses a dataset of labeled facial images with gender and age annotations. (Dataset not included due to size/privacy. You may use UTKFace or a custom set.)
+## Notebook
+The current notebook is [just_building_stuffs.ipynb](just_building_stuffs.ipynb). Open it in Jupyter Notebook, JupyterLab, or Google Colab and follow the cells to inspect the implementation.
 
-## 🛠 Technologies
-- Python 3
+## Technologies
+- Python
 - TensorFlow / Keras
+- MobileNetV2
 - OpenCV
-- MobileNetV2 (Transfer Learning)
-- Matplotlib, Pandas, NumPy
+- NumPy, pandas, and Matplotlib
 
-##  How to Run
-1. Clone this repo
-2. Install dependencies:  
-   `pip install -r requirements.txt`
-3. Run notebook or script:
-   ```bash
-   python gender_age_detector.py
+## Data and setup
+The facial-image dataset is not included. Obtain a compatible labelled dataset and follow the notebook's expected paths and preprocessing steps. Install the dependencies imported by the notebook before running it.
+
+## Responsible use
+Age and gender predictions from images can be inaccurate and should not be used to make consequential decisions about people. This repository is an educational computer-vision project.
